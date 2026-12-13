@@ -1,0 +1,32 @@
+class Vehicle:
+    def __init__(self,num,rent):
+        self.__vehicle_number=num
+        self.rent_per_day=rent
+    def get_number(self):
+        return self.__vehicle_number
+    def display_details(self):
+        print("Vehicle Number:",self.get_number)
+        print("Rent per day:",self.rent_per_day)
+class Car(Vehicle):
+    def __init__(self,num,rent,seats):
+        super().__init__(num,rent)
+        self.number_of_seats=seats
+    def display_details(self):
+        super().display_details()
+        print("Seats:",self.number_of_seats)
+class ElectricCar(Car):
+    def __init__(self,num,rent,seats,battery):
+        super().__init__(num,rent,seats)
+        self.battery_capacity=battery
+    def display_details(self):
+        super().display_details()
+        print("Battery_Capacity:",self.battery_capacity)
+num=(input("Enter the Vehicle number:"))
+rent=int(input("Enter the Rent per day:"))
+seats=int(input("Enter the Number of Seats:"))
+battery=int(input("Enter thye Battery Capacity:"))
+
+d=ElectricCar(num,rent,seats,battery)
+d.display_details()
+days=int(input("Enter rental days:"))
+print("Total Rent:",rent*days)
