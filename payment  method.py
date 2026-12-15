@@ -14,7 +14,6 @@ class CreditCard(Payment):
 class NetBanking(Payment):
     def process_payment(self, amount):
         return amount
-# Creating objects
 u1 = UPI()
 c1 = CreditCard()
 n1 = NetBanking()
