@@ -5,7 +5,7 @@ class Vehicle:
     def get_number(self):
         return self.__vehicle_number
     def display_details(self):
-        print("Vehicle Number:",self.get_number)
+        print("Vehicle Number:",self.get_number())
         print("Rent per day:",self.rent_per_day)
 class Car(Vehicle):
     def __init__(self,num,rent,seats):
